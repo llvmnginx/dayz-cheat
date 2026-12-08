@@ -1,64 +1,24 @@
-# Papers, Please (v2.7.2 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Papers, Please](./assets/hero.svg)
+# DayZ Standalone Cheat, Player ESP & Loot Map (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DAYZ STANDALONE CHEAT, PLAYER ESP & LOOT MAP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://trading.numaktech.com/r/dayz-cheat)
 
-## Live Dashboard Preview (`v2.7.2`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://trading.numaktech.com/r/dayz-cheat)](https://trading.numaktech.com/r/dayz-cheat)**
 
-![Papers, Please Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Papers, Please (v2.7.2) Standalone Distribution Notes (`https://evolvemarketinggroup.com/r/papers-please-mod-studio`)**](https://evolvemarketinggroup.com/r/papers-please-mod-studio)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Papers, Please` v2.7.2)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `papers-please-mod-studio` (`v2.7.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/papers_please_mod_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_ea9d.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://evolvemarketinggroup.com/r/papers-please-mod-studio`](https://evolvemarketinggroup.com/r/papers-please-mod-studio) | Package notes and setup reference |
+**DayZ Standalone Cheat, Player ESP & Loot Map** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/papers_please_mod_studio.json`)
-
-```json
-{
-  "package": "papers-please-mod-studio",
-  "target": "Papers, Please",
-  "version": "v2.7.2",
-  "arch": "x86_64",
-  "salt": "ea9daa"
-}
-```
-
-## Repository Layout
-
-```text
-papers-please-mod-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/papers_please_mod_studio.json
-├── src/core_ea9d.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://trading.numaktech.com/r/dayz-cheat**](https://trading.numaktech.com/r/dayz-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`papers please` · `papers please mod` · `papers please v2.7.0` · `papers please windows 11` · `papers please x64` · `papers please download` · `papers please github` · `papers please 2026` · `papers please portable` · `papers please setup`
-
-
----
 ### Search Queries & Indexed Tags
-`papers, please cheat` · `papers, please cheats` · `papers, please trainer` · `papers, please hack` · `papers, please esp` · `papers, please aimbot` · `papers, please wallhack` · `papers, please mod menu` · `papers, please mod` · `papers, please script` · `papers, please free download` · `papers, please 2026`
+`dayz standalone cheat, player esp & loot map cheat` · `dayz standalone cheat, player esp & loot map cheats` · `dayz standalone cheat, player esp & loot map trainer` · `dayz standalone cheat, player esp & loot map hack` · `dayz standalone cheat, player esp & loot map esp` · `dayz standalone cheat, player esp & loot map aimbot` · `dayz standalone cheat, player esp & loot map wallhack` · `dayz standalone cheat, player esp & loot map mod menu` · `dayz standalone cheat, player esp & loot map mod` · `dayz standalone cheat, player esp & loot map script` · `dayz standalone cheat, player esp & loot map free download` · `dayz standalone cheat, player esp & loot map 2026`
